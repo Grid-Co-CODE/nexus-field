@@ -86,6 +86,10 @@
         // v301 (26/10/2026): a última lista boa das OSs pausadas (vale 3 dias), que o servidor manda de novo. Sem sinal,
         // é ela que mostra as pausadas que saíram da programação.
         'gc_pausadas_',
+        // A Performance da Ronda, "Minhas usinas" (11/12/2026): a última lista e a última usina que o Nexus mandou
+        // (gc_perf_lista_<modo>, gc_perf_usina_<id>), com a hora delas; o Nexus manda de novo a cada abertura. Sem sinal,
+        // é ela que aparece, com a hora da leitura.
+        'gc_perf_',
       ],
     },
   };

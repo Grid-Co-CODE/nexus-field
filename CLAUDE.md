@@ -1007,6 +1007,8 @@ todo dia às 11h UTC, o contrato com o site (`contrato.yml`). Detalhes na seçã
     - `gc_inv_` (v309, a lista e o catálogo do inventário do almoxarifado, 12 h, e a marca do enviado): CACHE;
     - `gc_inv_rasc_` (v309, o rascunho da contagem): TRABALHO. Ganha do `gc_inv_` porque o `classificar` confere o
       trabalho antes.
+    - `gc_perf_` (a Performance da Ronda, "Minhas usinas", 11/12/2026: a última lista e a última usina que o Nexus
+      mandou, com a hora delas): CACHE. Classificada no mesmo trabalho em que nasceu, antes de o site publicar.
     Regra: quem cria a chave no site classifica aqui no mesmo trabalho. Para isso, roda o `conferirContrato` contra o
     `campo.html` do build antes de publicar.
   - **A issue diária (`contrato`, `ferramentas/issue-do-contrato.mjs`):** uma issue por TIPO, com rótulo e título
